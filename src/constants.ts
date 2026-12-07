@@ -1,1 +1,5 @@
-export const PORT = 3000;
+import "dotenv/config";
+
+export const envs = {
+  PORT: process.env.PORT || 3000,
+}

@@ -1,6 +1,8 @@
 import express, { Application } from "express";
 import { AppRoutes } from "./routes/AppRoutes";
-import { PORT } from "./constants";
+import { envs } from "./constants";
+
+const { PORT } = envs;
 
 const app: Application = express();
 const appRoutes = new AppRoutes();

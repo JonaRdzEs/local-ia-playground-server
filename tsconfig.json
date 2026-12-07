@@ -17,6 +17,7 @@
     "strict": true,
     "esModuleInterop": true, // Good for compatibility
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "noUnusedLocals": true
   }
 }
